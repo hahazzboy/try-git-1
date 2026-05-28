@@ -3,7 +3,7 @@ class ListNode:
         self.val = val
         self.next = next
 
-
+###hahahahahah
 class MyLinkedList:
 
     def __init__(self):
